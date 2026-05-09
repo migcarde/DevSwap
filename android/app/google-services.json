@@ -1,0 +1,162 @@
+{
+  "project_info": {
+    "project_number": "934707222447",
+    "project_id": "devswap-a9c2a",
+    "storage_bucket": "devswap-a9c2a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:934707222447:android:03e4bbade3cb37a24fc15a",
+        "android_client_info": {
+          "package_name": "com.micadev.devSwap"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "934707222447-pv4rte7ls2nbnd0sqohv5onqh02ilffj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGqCbExfyfr9tp12Mt1EJ_tOWQlXdr7j8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "934707222447-pv4rte7ls2nbnd0sqohv5onqh02ilffj.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "934707222447-hjs8s0k6r5ofi0f13664a788alt14h5a.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.micadev.devSwap"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:934707222447:android:af339c727ff3bc554fc15a",
+        "android_client_info": {
+          "package_name": "com.micadev.dev_swap"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "934707222447-pv4rte7ls2nbnd0sqohv5onqh02ilffj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGqCbExfyfr9tp12Mt1EJ_tOWQlXdr7j8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "934707222447-pv4rte7ls2nbnd0sqohv5onqh02ilffj.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "934707222447-hjs8s0k6r5ofi0f13664a788alt14h5a.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.micadev.devSwap"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:934707222447:android:1a8239f8c63d07a74fc15a",
+        "android_client_info": {
+          "package_name": "com.micadev.devswap"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "934707222447-b9hrn4ee93ctafbcg3v6trdd38oum3cj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.micadev.devswap",
+            "certificate_hash": "700b14c57b950a31be23f603d979cc5682f29866"
+          }
+        },
+        {
+          "client_id": "934707222447-pv4rte7ls2nbnd0sqohv5onqh02ilffj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGqCbExfyfr9tp12Mt1EJ_tOWQlXdr7j8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "934707222447-pv4rte7ls2nbnd0sqohv5onqh02ilffj.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "934707222447-hjs8s0k6r5ofi0f13664a788alt14h5a.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.micadev.devSwap"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:934707222447:android:c5b0f4281c6160f24fc15a",
+        "android_client_info": {
+          "package_name": "com.micadev.devswap2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "934707222447-pv4rte7ls2nbnd0sqohv5onqh02ilffj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGqCbExfyfr9tp12Mt1EJ_tOWQlXdr7j8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "934707222447-pv4rte7ls2nbnd0sqohv5onqh02ilffj.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "934707222447-hjs8s0k6r5ofi0f13664a788alt14h5a.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.micadev.devSwap"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

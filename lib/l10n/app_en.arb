@@ -1,0 +1,19 @@
+{
+  "@@locale": "en",
+  "helloWorld": "Hello World!",
+  "@helloWorld": {
+    "description": "A traditional greeting"
+  },
+  "devSwapTitle": "DevSwap",
+  "@devSwapTitle": {
+    "description": "The title of the app"
+  },
+  "devSwapSubtitle": "Reciprocal Android Beta Testing",
+  "@devSwapSubtitle": {
+    "description": "The subtitle of the app"
+  },
+  "signInWithGoogle": "Sign in with Google",
+  "@signInWithGoogle": {
+    "description": "Text for the Google sign-in button"
+  }
+}
