@@ -61,8 +61,7 @@ import 'app_localizations_en.dart';
 /// be consistent with the languages listed in the AppLocalizations.supportedLocales
 /// property.
 abstract class AppLocalizations {
-  AppLocalizations(String locale)
-    : localeName = intl.Intl.canonicalizedLocale(locale.toString());
+  AppLocalizations(String locale) : localeName = intl.Intl.canonicalizedLocale(locale.toString());
 
   final String localeName;
 
@@ -70,8 +69,7 @@ abstract class AppLocalizations {
     return Localizations.of<AppLocalizations>(context, AppLocalizations);
   }
 
-  static const LocalizationsDelegate<AppLocalizations> delegate =
-      _AppLocalizationsDelegate();
+  static const LocalizationsDelegate<AppLocalizations> delegate = _AppLocalizationsDelegate();
 
   /// A list of this localizations delegate along with the default localizations
   /// delegates.
@@ -83,16 +81,17 @@ abstract class AppLocalizations {
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
   /// of delegates is preferred or required.
-  static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
-      <LocalizationsDelegate<dynamic>>[
-        delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
-      ];
+  static const List<LocalizationsDelegate<dynamic>> localizationsDelegates = <LocalizationsDelegate<dynamic>>[
+    delegate,
+    GlobalMaterialLocalizations.delegate,
+    GlobalCupertinoLocalizations.delegate,
+    GlobalWidgetsLocalizations.delegate,
+  ];
 
   /// A list of this localizations delegate's supported locales.
-  static const List<Locale> supportedLocales = <Locale>[Locale('en')];
+  static const List<Locale> supportedLocales = <Locale>[
+    Locale('en')
+  ];
 
   /// A traditional greeting
   ///
@@ -117,10 +116,129 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Sign in with Google'**
   String get signInWithGoogle;
+
+  /// Navigation label for Hub
+  ///
+  /// In en, this message translates to:
+  /// **'Hub'**
+  String get navHub;
+
+  /// Navigation label for Marketplace
+  ///
+  /// In en, this message translates to:
+  /// **'Market'**
+  String get navMarket;
+
+  /// Navigation label for Published Apps
+  ///
+  /// In en, this message translates to:
+  /// **'Apps'**
+  String get navApps;
+
+  /// Navigation label for Inbox
+  ///
+  /// In en, this message translates to:
+  /// **'Inbox'**
+  String get navInbox;
+
+  /// Title of the Hub page
+  ///
+  /// In en, this message translates to:
+  /// **'DevSwap Hub'**
+  String get hubTitle;
+
+  /// Label for the published apps section
+  ///
+  /// In en, this message translates to:
+  /// **'Your Published Apps'**
+  String get publishedApps;
+
+  /// Button to view all items
+  ///
+  /// In en, this message translates to:
+  /// **'View All'**
+  String get viewAll;
+
+  /// Empty state message for apps
+  ///
+  /// In en, this message translates to:
+  /// **'No apps registered yet.'**
+  String get noAppsRegistered;
+
+  /// Button to register a new app
+  ///
+  /// In en, this message translates to:
+  /// **'Register App'**
+  String get registerApp;
+
+  /// Label for ongoing missions section
+  ///
+  /// In en, this message translates to:
+  /// **'Ongoing Missions'**
+  String get ongoingMissions;
+
+  /// Empty state message for missions
+  ///
+  /// In en, this message translates to:
+  /// **'No active missions.'**
+  String get noActiveMissions;
+
+  /// Button to find apps in the marketplace
+  ///
+  /// In en, this message translates to:
+  /// **'Find Apps'**
+  String get findApps;
+
+  /// Status banner title
+  ///
+  /// In en, this message translates to:
+  /// **'Account Status: {status}'**
+  String accountStatus(String status);
+
+  /// Message for active status
+  ///
+  /// In en, this message translates to:
+  /// **'Keep testing apps to maintain status.'**
+  String get activeStatusMsg;
+
+  /// Message for suspended status
+  ///
+  /// In en, this message translates to:
+  /// **'Suspended due to inactivity. Test 3 apps to recover.'**
+  String get suspendedStatusMsg;
+
+  /// Deadline label with time remaining
+  ///
+  /// In en, this message translates to:
+  /// **'Deadline: {time}'**
+  String deadline(String time);
+
+  /// Tester count display
+  ///
+  /// In en, this message translates to:
+  /// **'{count}/20 Testers'**
+  String testersCount(int count);
+
+  /// Days remaining in testing period
+  ///
+  /// In en, this message translates to:
+  /// **'{count} days left'**
+  String daysLeft(int count);
+
+  /// Status label for critical time
+  ///
+  /// In en, this message translates to:
+  /// **'CRITICAL'**
+  String get critical;
+
+  /// Status label for ongoing time
+  ///
+  /// In en, this message translates to:
+  /// **'ONGOING'**
+  String get ongoing;
 }
 
-class _AppLocalizationsDelegate
-    extends LocalizationsDelegate<AppLocalizations> {
+class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {
   const _AppLocalizationsDelegate();
 
   @override
@@ -129,24 +247,24 @@ class _AppLocalizationsDelegate
   }
 
   @override
-  bool isSupported(Locale locale) =>
-      <String>['en'].contains(locale.languageCode);
+  bool isSupported(Locale locale) => <String>['en'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
 }
 
 AppLocalizations lookupAppLocalizations(Locale locale) {
+
+
   // Lookup logic when only language code is specified.
   switch (locale.languageCode) {
-    case 'en':
-      return AppLocalizationsEn();
+    case 'en': return AppLocalizationsEn();
   }
 
   throw FlutterError(
     'AppLocalizations.delegate failed to load unsupported locale "$locale". This is likely '
     'an issue with the localizations generation tool. Please file an issue '
     'on GitHub with a reproducible sample app and the gen-l10n configuration '
-    'that was used.',
+    'that was used.'
   );
 }

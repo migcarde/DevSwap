@@ -15,5 +15,105 @@
   "signInWithGoogle": "Sign in with Google",
   "@signInWithGoogle": {
     "description": "Text for the Google sign-in button"
+  },
+  "navHub": "Hub",
+  "@navHub": {
+    "description": "Navigation label for Hub"
+  },
+  "navMarket": "Market",
+  "@navMarket": {
+    "description": "Navigation label for Marketplace"
+  },
+  "navApps": "Apps",
+  "@navApps": {
+    "description": "Navigation label for Published Apps"
+  },
+  "navInbox": "Inbox",
+  "@navInbox": {
+    "description": "Navigation label for Inbox"
+  },
+  "hubTitle": "DevSwap Hub",
+  "@hubTitle": {
+    "description": "Title of the Hub page"
+  },
+  "publishedApps": "Your Published Apps",
+  "@publishedApps": {
+    "description": "Label for the published apps section"
+  },
+  "viewAll": "View All",
+  "@viewAll": {
+    "description": "Button to view all items"
+  },
+  "noAppsRegistered": "No apps registered yet.",
+  "@noAppsRegistered": {
+    "description": "Empty state message for apps"
+  },
+  "registerApp": "Register App",
+  "@registerApp": {
+    "description": "Button to register a new app"
+  },
+  "ongoingMissions": "Ongoing Missions",
+  "@ongoingMissions": {
+    "description": "Label for ongoing missions section"
+  },
+  "noActiveMissions": "No active missions.",
+  "@noActiveMissions": {
+    "description": "Empty state message for missions"
+  },
+  "findApps": "Find Apps",
+  "@findApps": {
+    "description": "Button to find apps in the marketplace"
+  },
+  "accountStatus": "Account Status: {status}",
+  "@accountStatus": {
+    "description": "Status banner title",
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "activeStatusMsg": "Keep testing apps to maintain status.",
+  "@activeStatusMsg": {
+    "description": "Message for active status"
+  },
+  "suspendedStatusMsg": "Suspended due to inactivity. Test 3 apps to recover.",
+  "@suspendedStatusMsg": {
+    "description": "Message for suspended status"
+  },
+  "deadline": "Deadline: {time}",
+  "@deadline": {
+    "description": "Deadline label with time remaining",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "testersCount": "{count}/20 Testers",
+  "@testersCount": {
+    "description": "Tester count display",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysLeft": "{count} days left",
+  "@daysLeft": {
+    "description": "Days remaining in testing period",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "critical": "CRITICAL",
+  "@critical": {
+    "description": "Status label for critical time"
+  },
+  "ongoing": "ONGOING",
+  "@ongoing": {
+    "description": "Status label for ongoing time"
   }
 }
