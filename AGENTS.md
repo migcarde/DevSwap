@@ -38,6 +38,8 @@ Flutter code following Clean Architecture.
 - Maximum function length: 30 lines.
 - No console prints in production — use logger package and use its documentation to introduce it on the project properly.
 - No literals strings in widgets. Use l10n instead.
+- Never use raw strings as identifiers for routes, states, types, roles, categories, or any value from a closed set. Define a Dart enum instead. Example — bad: `status = 'active'`; good: `enum UserStatus { active, inactive }`. When integrating with JSON/Supabase, add a `fromString` factory or use freezed's union types to map between string and enum safely. Each enum must have their own file.
+
 
 ## The QA Engineer (@qa)
 You are a meticulous QA engineer and code auditor.

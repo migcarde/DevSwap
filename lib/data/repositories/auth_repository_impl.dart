@@ -1,6 +1,7 @@
 import 'package:google_sign_in/google_sign_in.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/logger/app_logger.dart';
+import '../../core/enums/user_status.dart';
 import '../../domain/entities/user_entity.dart';
 import '../../domain/repositories/auth_repository.dart';
 
@@ -22,6 +23,7 @@ class AuthRepositoryImpl implements AuthRepository {
         id: user.id,
         email: user.email ?? '',
         displayName: user.userMetadata?['full_name'] as String?,
+        status: UserStatus.fromString(user.userMetadata?['status'] as String?),
       );
     });
   }
@@ -82,6 +84,7 @@ class AuthRepositoryImpl implements AuthRepository {
         id: user.id,
         email: user.email ?? '',
         displayName: user.userMetadata?['full_name'] as String?,
+        status: UserStatus.fromString(user.userMetadata?['status'] as String?),
       );
     } catch (e, stackTrace) {
       AppLogger.e('Error signing in with Google', e, stackTrace);
